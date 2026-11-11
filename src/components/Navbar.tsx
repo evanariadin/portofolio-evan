@@ -67,7 +67,7 @@ export default function Navbar() {
     return `rounded-md px-3.5 py-2 text-sm font-medium transition-colors ${
       isActive
         ? 'text-accent'
-        : 'text-ink-muted hover:text-ink hover:bg-surface-subtle'
+        : 'text-gray-300 hover:text-white hover:bg-white/10'
     }`;
   };
 
@@ -75,8 +75,8 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'border-b border-accent-border bg-white/85 backdrop-blur-md'
-          : 'border-b border-transparent bg-white/0'
+          ? 'border-b border-white/10 bg-black/50 backdrop-blur-md'
+          : 'border-b border-transparent bg-black/0'
       }`}
     >
       <nav
@@ -86,7 +86,7 @@ export default function Navbar() {
         <a
           href="#home"
           onClick={closeMenu}
-          className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink"
+          className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-white"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent text-sm font-bold text-white">
             EA
@@ -117,7 +117,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setMenuOpen((v) => !v)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-ink transition-colors hover:bg-surface-subtle focus:outline-none focus:ring-2 focus:ring-accent/40 md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-white transition-colors hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-accent/40 md:hidden"
           aria-label={menuOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
@@ -129,7 +129,7 @@ export default function Navbar() {
       {menuOpen && (
         <div
           id="mobile-menu"
-          className="border-t border-accent-border bg-white px-6 py-4 md:hidden"
+          className="border-t border-white/10 bg-black/80 backdrop-blur-md px-6 py-4 md:hidden"
         >
           <ul className="flex flex-col gap-1">
             {navLinks.map((link) => (
@@ -139,8 +139,8 @@ export default function Navbar() {
                   onClick={closeMenu}
                   className={`block rounded-lg px-4 py-3 text-base font-medium transition-colors ${
                     activeSection === link.href.slice(1)
-                      ? 'bg-accent-soft text-accent'
-                      : 'text-ink-muted hover:text-ink hover:bg-surface-subtle'
+                      ? 'bg-accent/15 text-accent'
+                      : 'text-gray-300 hover:text-white hover:bg-white/10'
                   }`}
                   aria-current={
                     activeSection === link.href.slice(1) ? 'true' : undefined

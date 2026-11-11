@@ -10,29 +10,27 @@
   }
 
   body {
-    @apply bg-surface-white text-ink font-sans antialiased;
+    @apply text-white font-sans antialiased;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply text-ink font-semibold tracking-tight;
+    @apply text-white font-semibold tracking-tight;
   }
 
   ::selection {
-    @apply bg-accent/20 text-ink;
+    @apply bg-accent/30 text-white;
   }
 
-  /* Offset anchor scroll for fixed navbar */
   section[id] {
     scroll-margin-top: 4.5rem;
   }
 
-  /* Visible focus indicator for keyboard users */
   a:focus-visible,
   button:focus-visible,
   input:focus-visible,
   textarea:focus-visible,
   [tabindex]:focus-visible {
-    @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-white rounded-sm;
+    @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-[#0a0a0a] rounded-sm;
   }
 }
 
@@ -56,23 +54,23 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-sky-600 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-accent/40 focus:ring-offset-2 active:scale-[0.98];
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-accent-hover hover:shadow-lg hover:shadow-accent/20 focus:outline-none focus:ring-2 focus:ring-accent/40 focus:ring-offset-2 focus:ring-offset-[#0a0a0a] active:scale-[0.98];
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-accent-border bg-white px-5 py-2.5 text-sm font-semibold text-ink transition-all duration-200 hover:border-ink/30 hover:bg-surface-subtle focus:outline-none focus:ring-2 focus:ring-accent/40 focus:ring-offset-2 active:scale-[0.98];
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-sm transition-all duration-200 hover:border-white/40 hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-accent/40 focus:ring-offset-2 focus:ring-offset-[#0a0a0a] active:scale-[0.98];
   }
 
   .btn-ghost {
-    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold text-ink-muted transition-all duration-200 hover:text-ink hover:bg-surface-subtle focus:outline-none focus:ring-2 focus:ring-accent/40 focus:ring-offset-2 active:scale-[0.98];
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold text-gray-300 transition-all duration-200 hover:text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-accent/40 focus:ring-offset-2 focus:ring-offset-[#0a0a0a] active:scale-[0.98];
   }
 
   .badge {
-    @apply inline-flex items-center gap-1.5 rounded-full border border-accent-border bg-white px-3.5 py-1.5 text-xs font-medium text-ink-muted transition-colors hover:border-accent/40;
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-xs font-medium text-gray-300 transition-colors hover:border-accent/40;
   }
 
   .badge-accent {
-    @apply inline-flex items-center gap-1.5 rounded-full border border-accent/20 bg-accent-soft px-3.5 py-1.5 text-xs font-medium text-sky-700 transition-colors;
+    @apply inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/15 px-3.5 py-1.5 text-xs font-medium text-red-300 transition-colors;
   }
 
   .section-label {

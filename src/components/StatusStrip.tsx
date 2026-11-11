@@ -45,22 +45,22 @@ export default function StatusStrip() {
   const visible = items.filter((i) => i.show);
 
   return (
-    <section className="border-b border-accent-border bg-white py-10 sm:py-12">
+    <section className="border-b border-white/10 bg-black/20 backdrop-blur-sm py-10 sm:py-12">
       <div className="container-content">
-        <div className="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-accent-border bg-accent-border sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
           {visible.map(({ icon: Icon, label, value }) => (
             <div
               key={label}
-              className="flex items-start gap-3 bg-white p-5 transition-colors hover:bg-surface-subtle"
+              className="flex items-start gap-3 bg-black/30 p-5 transition-colors hover:bg-black/40"
             >
-              <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent">
+              <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-accent/15 text-accent">
                 <Icon size={18} />
               </div>
               <div className="min-w-0">
-                <p className="text-xs font-medium uppercase tracking-wide text-ink-muted">
+                <p className="text-xs font-medium uppercase tracking-wide text-gray-400">
                   {label}
                 </p>
-                <p className="mt-1 text-sm font-semibold text-ink break-words">
+                <p className="mt-1 text-sm font-semibold text-white break-words">
                   {value}
                 </p>
               </div>

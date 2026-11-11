@@ -25,13 +25,13 @@ export default function ProfilePhoto({ size = 'xl' }: ProfilePhotoProps) {
   return (
     <div className="relative inline-flex items-center justify-center">
       <div
-        className={`absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/20 to-sky-200/30 blur-2xl ${
+        className={`absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/20 to-red-900/20 blur-2xl ${
           size === 'xl' ? 'scale-110' : 'scale-105'
         }`}
         aria-hidden="true"
       />
       <div
-        className={`relative overflow-hidden rounded-2xl border-2 border-accent/30 bg-surface-subtle shadow-sm ring-4 ring-white ${sizeClasses[size]}`}
+        className={`relative overflow-hidden rounded-2xl border-2 border-accent/30 bg-white/5 shadow-lg ring-4 ring-black/20 ${sizeClasses[size]}`}
       >
         {!imgError ? (
           <img
@@ -44,7 +44,7 @@ export default function ProfilePhoto({ size = 'xl' }: ProfilePhotoProps) {
             height={320}
           />
         ) : (
-          <div className="flex h-full w-full items-center justify-center bg-accent-soft font-bold text-accent">
+          <div className="flex h-full w-full items-center justify-center bg-accent/20 font-bold text-accent">
             {initials}
           </div>
         )}
