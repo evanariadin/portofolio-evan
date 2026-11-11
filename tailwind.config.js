@@ -9,9 +9,9 @@ export default {
           muted: '#64748B',
         },
         accent: {
-          DEFAULT: '#B91C1C',
-          hover: '#991B1B',
-          soft: '#FEF2F2',
+          DEFAULT: '#FF0000',
+          hover: '#CC0000',
+          soft: '#FFF0F0',
           border: '#E2E8F0',
         },
         surface: {

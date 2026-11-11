@@ -70,7 +70,7 @@
   }
 
   .badge-accent {
-    @apply inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/15 px-3.5 py-1.5 text-xs font-medium text-red-300 transition-colors;
+    @apply inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/15 px-3.5 py-1.5 text-xs font-medium text-red-200 transition-colors;
   }
 
   .section-label {

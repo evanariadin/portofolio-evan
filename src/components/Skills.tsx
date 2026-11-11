@@ -16,7 +16,7 @@ function levelColor(level: SkillLevel): string {
     case 'intermediate':
       return 'bg-accent';
     case 'advanced':
-      return 'bg-red-600';
+      return 'bg-red-700';
     default:
       return 'bg-red-300';
   }

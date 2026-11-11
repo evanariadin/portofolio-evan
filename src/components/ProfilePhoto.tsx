@@ -25,7 +25,7 @@ export default function ProfilePhoto({ size = 'xl' }: ProfilePhotoProps) {
   return (
     <div className="relative inline-flex items-center justify-center">
       <div
-        className={`absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/20 to-red-900/20 blur-2xl ${
+        className={`absolute inset-0 rounded-2xl bg-gradient-to-br from-accent/20 to-accent/5 blur-2xl ${
           size === 'xl' ? 'scale-110' : 'scale-105'
         }`}
         aria-hidden="true"

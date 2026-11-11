@@ -61,7 +61,7 @@ function ProjectCard({ project }: { project: Project }) {
         </p>
 
         {project.results && (
-          <p className="mt-3 rounded-lg bg-accent/10 px-3 py-2 text-xs font-medium text-red-300">
+          <p className="mt-3 rounded-lg bg-accent/10 px-3 py-2 text-xs font-medium text-red-200">
             {project.results}
           </p>
         )}
