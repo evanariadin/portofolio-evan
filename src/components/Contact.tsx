@@ -38,10 +38,10 @@ export default function Contact() {
     >
       <div className="container-content">
         <p className="section-label mb-3">Contact</p>
-        <h2 className="text-balance text-3xl font-bold tracking-tight text-white sm:text-4xl">
+        <h2 className="text-balance text-3xl font-bold tracking-tight text-accent sm:text-4xl">
           Let's build something together.
         </h2>
-        <p className="mt-4 max-w-2xl text-base text-gray-400">
+        <p className="mt-4 max-w-2xl text-base text-white">
           Open to cloud engineering internships, freelance MVP builds, and
           collaborations. Reach out through any of the channels below or use the
           form.
@@ -57,10 +57,10 @@ export default function Contact() {
                 <Mail size={18} />
               </div>
               <div className="min-w-0">
-                <p className="text-xs font-medium uppercase tracking-wide text-gray-400">
+                <p className="text-xs font-medium uppercase tracking-wide text-white">
                   Email
                 </p>
-                <p className="text-sm font-semibold text-white truncate">
+                <p className="text-sm font-semibold text-accent truncate">
                   {profile.email}
                 </p>
               </div>
@@ -81,10 +81,10 @@ export default function Contact() {
                     <Icon size={18} />
                   </div>
                   <div className="min-w-0">
-                    <p className="text-xs font-medium uppercase tracking-wide text-gray-400">
+                    <p className="text-xs font-medium uppercase tracking-wide text-white">
                       {social.label}
                     </p>
-                    <p className="text-sm font-semibold text-white truncate">
+                    <p className="text-sm font-semibold text-accent truncate">
                       {social.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}
                     </p>
                   </div>
@@ -112,7 +112,7 @@ export default function Contact() {
                   required
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  className="mt-2 w-full rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder:text-gray-500 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+                  className="mt-2 w-full rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder:text-white/50 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
                   placeholder="Your name"
                 />
               </div>
@@ -130,7 +130,7 @@ export default function Contact() {
                   required
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  className="mt-2 w-full rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder:text-gray-500 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+                  className="mt-2 w-full rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder:text-white/50 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
                   placeholder="you@example.com"
                 />
               </div>
@@ -148,7 +148,7 @@ export default function Contact() {
                   rows={5}
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
-                  className="mt-2 w-full resize-y rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder:text-gray-500 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
+                  className="mt-2 w-full resize-y rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white placeholder:text-white/50 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
                   placeholder="Tell me about your project or opportunity..."
                 />
               </div>
@@ -158,7 +158,7 @@ export default function Contact() {
                 Send Message
               </button>
 
-              <p className="flex items-start gap-2 text-xs text-gray-400">
+              <p className="flex items-start gap-2 text-xs text-white">
                 <Info size={14} className="mt-0.5 shrink-0" />
                 This form opens your email client with the message pre-filled. No
                 data is stored or sent to a server.

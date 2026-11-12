@@ -23,7 +23,7 @@ export default function App() {
         <source src="/video/japanese.mp4" type="video/mp4" />
       </video>
       <div
-        className="fixed inset-0 h-full w-full bg-black/60"
+        className="fixed inset-0 h-full w-full bg-black/40"
         style={{ zIndex: -1 }}
         aria-hidden="true"
       />

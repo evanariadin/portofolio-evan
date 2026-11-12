@@ -20,18 +20,18 @@ export default function Footer() {
               <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent text-sm font-bold text-white">
                 EA
               </span>
-              <span className="text-lg font-bold tracking-tight text-white">
+              <span className="text-lg font-bold tracking-tight text-accent">
                 {profile.publicName}
               </span>
             </div>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-gray-400">
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-white">
               {profile.primaryFocus} enthusiast and indie builder. Open to cloud
               engineering internships, freelance MVP builds, and collaborations.
             </p>
             <div className="mt-6 flex items-center gap-3">
               <a
                 href={`mailto:${profile.email}`}
-                className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-gray-400 transition-colors hover:border-accent/40 hover:text-accent"
+                className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white transition-colors hover:border-accent/40 hover:text-accent"
                 aria-label="Email"
               >
                 <Mail size={18} />
@@ -45,7 +45,7 @@ export default function Footer() {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-gray-400 transition-colors hover:border-accent/40 hover:text-accent"
+                    className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white transition-colors hover:border-accent/40 hover:text-accent"
                     aria-label={social.label}
                   >
                     <Icon size={18} />
@@ -56,7 +56,7 @@ export default function Footer() {
           </div>
 
           <div className="sm:col-span-2 lg:col-span-1">
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-white">
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-accent">
               Navigate
             </h3>
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-1">
@@ -70,7 +70,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-sm text-gray-400 transition-colors hover:text-white"
+                    className="text-sm text-white transition-colors hover:text-accent"
                   >
                     {link.label}
                   </a>
@@ -81,16 +81,16 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 sm:flex-row">
-          <p className="text-xs text-gray-400">
+          <p className="text-xs text-white">
             &copy; {year} {profile.publicName}. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
-            <p className="text-xs text-gray-400">
+            <p className="text-xs text-white">
               Last updated {profile.lastUpdated}
             </p>
             <a
               href="#home"
-              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-gray-400 transition-colors hover:border-accent/40 hover:text-accent"
+              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white transition-colors hover:border-accent/40 hover:text-accent"
               aria-label="Back to top"
             >
               <ArrowUp size={16} />

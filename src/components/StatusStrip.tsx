@@ -57,10 +57,10 @@ export default function StatusStrip() {
                 <Icon size={18} />
               </div>
               <div className="min-w-0">
-                <p className="text-xs font-medium uppercase tracking-wide text-gray-400">
+                <p className="text-xs font-medium uppercase tracking-wide text-white">
                   {label}
                 </p>
-                <p className="mt-1 text-sm font-semibold text-white break-words">
+                <p className="mt-1 text-sm font-semibold text-accent break-words">
                   {value}
                 </p>
               </div>

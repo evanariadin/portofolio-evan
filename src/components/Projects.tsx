@@ -20,9 +20,9 @@ function statusColor(status: Project['status']): string {
     case 'maintained':
       return 'text-accent bg-accent/10 border-accent/30';
     case 'archived':
-      return 'text-gray-400 bg-white/5 border-white/15';
+      return 'text-white bg-white/5 border-white/15';
     default:
-      return 'text-gray-400 bg-white/5 border-white/15';
+      return 'text-white bg-white/5 border-white/15';
   }
 }
 
@@ -53,15 +53,15 @@ function ProjectCard({ project }: { project: Project }) {
           </span>
         </div>
 
-        <h3 className="mt-3 text-lg font-semibold text-white">
+        <h3 className="mt-3 text-lg font-semibold text-accent">
           {project.title}
         </h3>
-        <p className="mt-2 text-sm leading-relaxed text-gray-400">
+        <p className="mt-2 text-sm leading-relaxed text-white">
           {project.description}
         </p>
 
         {project.results && (
-          <p className="mt-3 rounded-lg bg-accent/10 px-3 py-2 text-xs font-medium text-red-200">
+          <p className="mt-3 rounded-lg bg-accent/10 px-3 py-2 text-xs font-medium text-white">
             {project.results}
           </p>
         )}
@@ -70,7 +70,7 @@ function ProjectCard({ project }: { project: Project }) {
           {project.technologies.map((tech) => (
             <span
               key={tech}
-              className="rounded-md bg-white/5 px-2 py-1 text-xs font-medium text-gray-400"
+              className="rounded-md bg-white/5 px-2 py-1 text-xs font-medium text-white"
             >
               {tech}
             </span>
@@ -83,7 +83,7 @@ function ProjectCard({ project }: { project: Project }) {
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-400 transition-colors hover:text-white"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-white transition-colors hover:text-accent"
             >
               <Github size={15} />
               Code
@@ -94,7 +94,7 @@ function ProjectCard({ project }: { project: Project }) {
               href={project.liveDemoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-400 transition-colors hover:text-accent"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-white transition-colors hover:text-accent"
             >
               <ExternalLink size={15} />
               Live Demo
@@ -105,7 +105,7 @@ function ProjectCard({ project }: { project: Project }) {
               href={project.documentationUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-gray-400 transition-colors hover:text-white"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-white transition-colors hover:text-accent"
             >
               <BookOpen size={15} />
               Docs
@@ -126,7 +126,7 @@ export default function Projects() {
       >
         <div className="container-content">
           <p className="section-label mb-3">Projects</p>
-          <h2 className="text-balance text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          <h2 className="text-balance text-3xl font-bold tracking-tight text-accent sm:text-4xl">
             Things I've built and deployed.
           </h2>
 
@@ -134,7 +134,7 @@ export default function Projects() {
             <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-accent/15 text-accent">
               <FolderOpen size={24} />
             </div>
-            <p className="mt-5 max-w-md text-balance text-base text-gray-400">
+            <p className="mt-5 max-w-md text-balance text-base text-white">
               Real projects with live links, tech stacks, and measurable results
               will be showcased here as they're completed. No placeholder work —
               only what's actually deployed.
@@ -152,10 +152,10 @@ export default function Projects() {
     >
       <div className="container-content">
         <p className="section-label mb-3">Projects</p>
-        <h2 className="text-balance text-3xl font-bold tracking-tight text-white sm:text-4xl">
+        <h2 className="text-balance text-3xl font-bold tracking-tight text-accent sm:text-4xl">
           Things I've built and deployed.
         </h2>
-        <p className="mt-4 max-w-2xl text-base text-gray-400">
+        <p className="mt-4 max-w-2xl text-base text-white">
           A curated collection of cloud engineering projects and indie MVPs —
           each one solving a real problem with production-ready infrastructure.
         </p>

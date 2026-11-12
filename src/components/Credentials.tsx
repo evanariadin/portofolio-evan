@@ -13,7 +13,7 @@ export default function Credentials() {
     >
       <div className="container-content">
         <p className="section-label mb-3">Credentials</p>
-        <h2 className="text-balance text-3xl font-bold tracking-tight text-white sm:text-4xl">
+        <h2 className="text-balance text-3xl font-bold tracking-tight text-accent sm:text-4xl">
           Certificates & achievements.
         </h2>
 
@@ -28,10 +28,10 @@ export default function Credentials() {
                   <Award size={20} />
                 </div>
                 <div className="min-w-0">
-                  <h3 className="text-base font-semibold text-white">
+                  <h3 className="text-base font-semibold text-accent">
                     {cred.name}
                   </h3>
-                  <p className="mt-0.5 text-sm text-gray-400">
+                  <p className="mt-0.5 text-sm text-white">
                     {cred.issuingOrganization}
                   </p>
                 </div>
@@ -48,7 +48,7 @@ export default function Credentials() {
                 </div>
               )}
 
-              <div className="mt-4 flex items-center gap-1.5 text-xs text-gray-400">
+              <div className="mt-4 flex items-center gap-1.5 text-xs text-white">
                 <Calendar size={13} />
                 {cred.issueDate}
               </div>
@@ -58,7 +58,7 @@ export default function Credentials() {
                   href={cred.credentialUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-medium text-gray-400 transition-colors hover:text-accent"
+                  className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-medium text-white transition-colors hover:text-accent"
                 >
                   <ExternalLink size={15} />
                   Verify credential

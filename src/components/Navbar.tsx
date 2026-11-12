@@ -67,7 +67,7 @@ export default function Navbar() {
     return `rounded-md px-3.5 py-2 text-sm font-medium transition-colors ${
       isActive
         ? 'text-accent'
-        : 'text-gray-300 hover:text-white hover:bg-white/10'
+        : 'text-white hover:text-accent hover:bg-white/10'
     }`;
   };
 
@@ -86,7 +86,7 @@ export default function Navbar() {
         <a
           href="#home"
           onClick={closeMenu}
-          className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-white"
+          className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-accent"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent text-sm font-bold text-white">
             EA
@@ -140,7 +140,7 @@ export default function Navbar() {
                   className={`block rounded-lg px-4 py-3 text-base font-medium transition-colors ${
                     activeSection === link.href.slice(1)
                       ? 'bg-accent/15 text-accent'
-                      : 'text-gray-300 hover:text-white hover:bg-white/10'
+                      : 'text-white hover:text-accent hover:bg-white/10'
                   }`}
                   aria-current={
                     activeSection === link.href.slice(1) ? 'true' : undefined
